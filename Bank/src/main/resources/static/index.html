@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bank</title>
+</head>
+<body>
+<h2>Bank</h2>
+
+<p>
+    Login with browser basic form:
+    <br>Super Admin: admin / admin123
+    <br>Customer: john / john123
+</p>
+
+<h3>Customer transaction form</h3>
+<form id="txForm">
+    Card Number: <input type="text" id="cardNumber" value="4111111111111111"><br>
+    PIN: <input type="password" id="pin" value="1234"><br>
+    Amount: <input type="number" id="amount" value="1000"><br>
+    Type:
+    <select id="type">
+        <option value="topup">Topup</option>
+        <option value="withdraw">Withdraw</option>
+    </select>
+    <br>
+    <button type="submit">Submit</button>
+</form>
+
+<pre id="txResult"></pre>
+
+<h3>Customer: my transactions</h3>
+<button onclick="loadMyTx()">Load my transactions</button>
+<pre id="myTx"></pre>
+
+<h3>Admin: all transactions</h3>
+<button onclick="loadAllTx()">Load all transactions</button>
+<pre id="allTx"></pre>
+
+<script src="js/app.js"></script>
+</body>
+</html>
